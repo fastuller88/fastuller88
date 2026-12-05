@@ -18,64 +18,59 @@ Alongside my work on engineering teams, I have independently built complete prod
 
 That experience informs how I approach backend engineering: understanding the product, its users, and the workflows each service supports.
 
-## Selected projects
+## Selected projects and educational work
 
-These projects complement my recent backend experience with examples of product development and geospatial software. The years refer to their original development, rather than the publication of this portfolio.
+These projects complement my recent backend experience with examples of product development and geospatial software. The years place each project in my development trajectory, rather than marking its publication in this portfolio.
 
-### SISURBANO and MESUÉ · 2019
-
-I developed these QGIS tools for **LlactaLAB, Universidad de Cuenca**. They are university projects; the institutional repositories retain their documentation and attribution.
-
-- **SISURBANO** calculates urban sustainability indicators from spatial data, covering the built environment, the biophysical environment, mobility, and socio-spatial conditions. [Institutional repository and documentation](https://github.com/llactalab/sisurbano).
-- **MESUÉ** supports spatial assessment of urban sustainability using those dimensions. I developed the adaptation based on the existing **SSAM** tool, as acknowledged in the project's documentation. [Institutional repository and documentation](https://github.com/llactalab/mesue).
-
-*Python · QGIS · Spatial analysis*
-
-### Carpool — Kombicar
+### Carpool — Kombicar · 2023
 
 An independent shared-travel and parcel-delivery product I built by adapting the transport-domain foundation developed for Tururuta. Drivers publish journeys, passengers search or request trips, and participants coordinate through proposals, automatic or driver-approved bookings, real-time availability, chat, and reputation.
 
-The ecosystem includes:
+**Technologies:** Node.js · Express · MongoDB · Vue.js · Socket.IO · Android WebView · iOS WKWebView · Firebase
+
+**Components and documentation:**
 
 - **[Web frontend](https://github.com/fastuller88/carpool-frontend-public):** trip publishing, discovery, passenger and parcel bookings, profiles, and chat.
 - **[Backend](https://github.com/fastuller88/carpool-backend-public):** APIs, journey and reservation data, booking responses, notifications, and real-time communication.
-- **[Android Mobile](https://github.com/fastuller88/carpool-android-mobile-public):** mobile access to Carpool through Android WebView, with Firebase notifications, image-selection support, and connection handling.
-- **[iOS Mobile](https://github.com/fastuller88/carpool-ios-mobile-public):** mobile access through WKWebView, with Firebase notifications and notification-driven navigation.
+- **[Android Mobile](https://github.com/fastuller88/carpool-android-mobile-public):** Android WebView integration, Firebase notifications, image selection, and connection handling.
+- **[iOS Mobile](https://github.com/fastuller88/carpool-ios-mobile-public):** WKWebView integration, Firebase notifications, and notification-driven navigation.
 
-The public repositories document the business rules, component architecture, MongoDB models, and workflow sequences.
-
-*Node.js · Express · MongoDB · Vue.js · Socket.IO · Android / iOS WebView*
-
-### Transport Platform — Tururuta and BuscarFly · 2018
-
-An ecosystem connecting transport company operations with online passenger booking. My work spans the administrative and passenger-facing applications, their backend services, and real-time interactions.
-
-- **Tururuta** manages routes, fares, vehicles, departure planning, reservations, and tickets.
-- **BuscarFly** provides journey discovery, seat selection, and booking workflows connected to the transport inventory. Socket.IO distributes seat-selection updates among clients viewing the same departure.
-
-The documentation follows business rules across the four applications, covering route segments, seat availability, and frontend/backend coordination.
-
-*Node.js · Express · MongoDB · Vue.js · Socket.IO*
-
-[Project overview](https://github.com/fastuller88/transport-platform) · [Architecture](https://github.com/fastuller88/transport-platform/blob/main/docs/architecture.md) · [User manual](https://github.com/fastuller88/tururuta-frontend-public/blob/master/docs/user-manual.md) · [Screen gallery](https://github.com/fastuller88/tururuta-frontend-public/blob/master/docs/screen-gallery.md)
-
-Source: Tururuta [backend](https://github.com/fastuller88/tururuta-backend-public) / [frontend](https://github.com/fastuller88/tururuta-frontend-public) · BuscarFly [backend](https://github.com/fastuller88/buscarfly-backend-public) / [frontend](https://github.com/fastuller88/buscarfly-frontend-public)
-
-### Mi Tierra · 2018
-
-An institutional application I developed for Ecuador's **Superintendencia de Ordenamiento Territorial (SOT)**. It lets people submit geolocated reports with descriptions and photographs, follow their reports, and exchange messages with the institution. An administrative interface supports report review and follow-up.
-
-*Node.js · Express · MongoDB · Vue.js · Leaflet*
-
-The source code remains private; this entry describes my engineering contribution.
-
-## GIS education
+The repositories document business rules, component architecture, MongoDB models, mobile integration, and workflow sequences.
 
 ### QGIS 3 introductory course · 2020
 
 Spanish-language learning materials I prepared for an introductory QGIS course, covering GIS fundamentals, the QGIS interface, vector data, symbology, and classification through practical exercises. Some content is adapted from the official QGIS documentation, as credited in the course repository.
 
-[Course materials](https://github.com/fastuller88/curso-qgis-basico)
+**Technologies:** QGIS 3 · GIS · Vector data · Cartography
+
+**Materials and documentation:** [Course repository](https://github.com/fastuller88/curso-qgis-basico)
+
+### SISURBANO and MESUÉ · 2019
+
+I developed these QGIS tools for **LlactaLAB, Universidad de Cuenca**. SISURBANO calculates urban sustainability indicators covering the built environment, the biophysical environment, mobility, and socio-spatial conditions. MESUÉ supports spatial assessment of urban sustainability through an adaptation I developed from the existing **SSAM** tool.
+
+These are university projects; the institutional repositories retain their documentation, ownership, and attribution, including the SSAM foundation of MESUÉ.
+
+**Technologies:** Python · QGIS · Spatial analysis
+
+**Components and documentation:**
+
+- **[SISURBANO](https://github.com/llactalab/sisurbano):** urban sustainability indicators and spatial analysis.
+- **[MESUÉ](https://github.com/llactalab/mesue):** spatial assessment of urban sustainability.
+
+### Transport Platform — Tururuta and BuscarFly · 2018
+
+An ecosystem connecting transport company operations with online passenger booking. I built the administrative and passenger-facing applications and their backend services. Tururuta manages routes, fares, vehicles, departure planning, reservations, and tickets; BuscarFly provides journey discovery, seat selection, and booking workflows connected to that inventory. Socket.IO distributes seat-selection updates among clients viewing the same departure.
+
+**Technologies:** Node.js · Express · MongoDB · Vue.js · Socket.IO
+
+**Components and documentation:**
+
+- **Tururuta:** [Frontend](https://github.com/fastuller88/tururuta-frontend-public) · [Backend](https://github.com/fastuller88/tururuta-backend-public)
+- **BuscarFly:** [Frontend](https://github.com/fastuller88/buscarfly-frontend-public) · [Backend](https://github.com/fastuller88/buscarfly-backend-public)
+- **Ecosystem:** [Project overview](https://github.com/fastuller88/transport-platform) · [Architecture](https://github.com/fastuller88/transport-platform/blob/main/docs/architecture.md) · [User manual](https://github.com/fastuller88/tururuta-frontend-public/blob/master/docs/user-manual.md) · [Screen gallery](https://github.com/fastuller88/tururuta-frontend-public/blob/master/docs/screen-gallery.md)
+
+The documentation follows business rules across the four applications, including route segments, seat availability, data models, and frontend/backend coordination.
 
 ## Technical focus
 
