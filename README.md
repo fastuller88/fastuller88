@@ -18,18 +18,27 @@ Alongside my work on engineering teams, I have independently built complete prod
 
 That experience informs how I approach backend engineering: understanding the product, its users, and the workflows each service supports.
 
-## Selected public work
+## Selected projects
 
-These projects document my independent product development and earlier geospatial work. They complement my recent professional experience with source code, domain models, and implementation details that can be explored directly.
+These projects complement my recent backend experience with examples of product development and geospatial software. The years refer to their original development, rather than the publication of this portfolio.
 
-### Transport Platform — Tururuta and BuscarFly
+### SISURBANO and MESUÉ · 2019
 
-An ecosystem connecting transport company operations with online passenger booking. I developed both the administrative and passenger-facing applications, including their backend services and real-time interactions.
+I developed these QGIS tools for **LlactaLAB, Universidad de Cuenca**. They are university projects; the institutional repositories retain their documentation and attribution.
 
-- **Tururuta** manages routes, fares, vehicles, departure planning, reservations, and tickets. Its documentation includes the original user manual and interface screenshots.
+- **SISURBANO** calculates urban sustainability indicators from spatial data, covering the built environment, the biophysical environment, mobility, and socio-spatial conditions. [Institutional repository and documentation](https://github.com/llactalab/sisurbano).
+- **MESUÉ** supports spatial assessment of urban sustainability using those dimensions. I developed the adaptation based on the existing **SSAM** tool, as acknowledged in the project's documentation. [Institutional repository and documentation](https://github.com/llactalab/mesue).
+
+*Python · QGIS · Spatial analysis*
+
+### Transport Platform — Tururuta and BuscarFly · 2018
+
+An ecosystem connecting transport company operations with online passenger booking. My work spans the administrative and passenger-facing applications, their backend services, and real-time interactions.
+
+- **Tururuta** manages routes, fares, vehicles, departure planning, reservations, and tickets.
 - **BuscarFly** provides journey discovery, seat selection, and booking workflows connected to the transport inventory. Socket.IO distributes seat-selection updates among clients viewing the same departure.
 
-The documentation follows business rules across the frontends and backends, covering route segments, seat availability, and the coordination between applications.
+The documentation follows business rules across the four applications, covering route segments, seat availability, and frontend/backend coordination.
 
 *Node.js · Express · MongoDB · Vue.js · Socket.IO*
 
@@ -37,13 +46,21 @@ The documentation follows business rules across the frontends and backends, cove
 
 Source: Tururuta [backend](https://github.com/fastuller88/tururuta-backend-public) / [frontend](https://github.com/fastuller88/tururuta-frontend-public) · BuscarFly [backend](https://github.com/fastuller88/buscarfly-backend-public) / [frontend](https://github.com/fastuller88/buscarfly-frontend-public)
 
-### SISURBANO — Urban sustainability analysis
+### Mi Tierra · 2018
 
-A QGIS plugin for calculating urban sustainability indicators from spatial data. This project reflects my background in geospatial software and in translating domain-specific methods into tools for analysis.
+An institutional application I developed for Ecuador's **Superintendencia de Ordenamiento Territorial (SOT)**. It lets people submit geolocated reports with descriptions and photographs, follow their reports, and exchange messages with the institution. An administrative interface supports report review and follow-up.
 
-*Python · QGIS · pandas*
+*Node.js · Express · MongoDB · Vue.js · Leaflet*
 
-[Source and documentation](https://github.com/fastuller88/sisurbano)
+The source code remains private; this entry describes my engineering contribution.
+
+## GIS education
+
+### QGIS 3 introductory course · 2020
+
+Spanish-language learning materials I prepared for an introductory QGIS course, covering GIS fundamentals, the QGIS interface, vector data, symbology, and classification through practical exercises. Some content is adapted from the official QGIS documentation, as credited in the course repository.
+
+[Course materials](https://github.com/fastuller88/curso-qgis-basico)
 
 ## Technical focus
 
