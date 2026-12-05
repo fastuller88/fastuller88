@@ -39,7 +39,8 @@ The ecosystem includes:
 
 - **[Web frontend](https://github.com/fastuller88/carpool-frontend-public):** trip publishing, discovery, passenger and parcel bookings, profiles, and chat.
 - **[Backend](https://github.com/fastuller88/carpool-backend-public):** APIs, journey and reservation data, booking responses, notifications, and real-time communication.
-- **Android and iOS applications:** WebView clients providing mobile access to the web product. Their source repositories remain private.
+- **[Android Mobile](https://github.com/fastuller88/carpool-android-mobile-public):** mobile access to Carpool through Android WebView, with Firebase notifications, image-selection support, and connection handling.
+- **[iOS Mobile](https://github.com/fastuller88/carpool-ios-mobile-public):** mobile access through WKWebView, with Firebase notifications and notification-driven navigation.
 
 The public repositories document the business rules, component architecture, MongoDB models, and workflow sequences.
 
