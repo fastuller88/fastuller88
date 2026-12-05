@@ -37,6 +37,8 @@ An independent shared-travel and parcel-delivery product I built by adapting the
 
 The repositories document business rules, component architecture, MongoDB models, mobile integration, and workflow sequences.
 
+I also automated frontend and backend deployment using **GitHub Actions, self-hosted runners, Nginx, and PM2**. The repositories explain the original delivery workflows and server configuration boundaries: [Frontend deployment](https://github.com/fastuller88/carpool-frontend-public/blob/main/docs/deployment.md) · [Backend deployment](https://github.com/fastuller88/carpool-backend-public/blob/main/docs/deployment.md).
+
 ### QGIS 3 introductory course · 2020
 
 Spanish-language learning materials I prepared for an introductory QGIS course, covering GIS fundamentals, the QGIS interface, vector data, symbology, and classification through practical exercises. Some content is adapted from the official QGIS documentation, as credited in the course repository.
