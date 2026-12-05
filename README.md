@@ -31,6 +31,20 @@ I developed these QGIS tools for **LlactaLAB, Universidad de Cuenca**. They are 
 
 *Python · QGIS · Spatial analysis*
 
+### Carpool — Kombicar
+
+An independent shared-travel and parcel-delivery product I built by adapting the transport-domain foundation developed for Tururuta. Drivers publish journeys, passengers search or request trips, and participants coordinate through proposals, automatic or driver-approved bookings, real-time availability, chat, and reputation.
+
+The ecosystem includes:
+
+- **[Web frontend](https://github.com/fastuller88/carpool-frontend-public):** trip publishing, discovery, passenger and parcel bookings, profiles, and chat.
+- **[Backend](https://github.com/fastuller88/carpool-backend-public):** APIs, journey and reservation data, booking responses, notifications, and real-time communication.
+- **Android and iOS applications:** WebView clients providing mobile access to the web product. Their source repositories remain private.
+
+The public repositories document the business rules, component architecture, MongoDB models, and workflow sequences.
+
+*Node.js · Express · MongoDB · Vue.js · Socket.IO · Android / iOS WebView*
+
 ### Transport Platform — Tururuta and BuscarFly · 2018
 
 An ecosystem connecting transport company operations with online passenger booking. My work spans the administrative and passenger-facing applications, their backend services, and real-time interactions.
