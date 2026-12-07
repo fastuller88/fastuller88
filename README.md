@@ -20,7 +20,20 @@ That experience informs how I approach backend engineering: understanding the pr
 
 ## Selected projects and educational work
 
-These projects complement my recent backend experience with examples of product development and geospatial software. The years place each project in my development trajectory, rather than marking its publication in this portfolio.
+These projects complement my recent backend experience with examples of product development, AI applications, and geospatial software. The years place each project in my development trajectory, rather than marking its publication in this portfolio.
+
+### Grimorio · 2026
+
+A configurable AI assistant platform I built to support continuity across interactions through profile-driven context and memory policies. The architecture separates the web experience and backend infrastructure from a privately injected behavioral core, keeping the assistant's identity and knowledge outside the public repositories.
+
+**Technologies:** TypeScript · Node.js · NestJS · React · Vite · MongoDB · OpenAI SDK · Clerk · REST/SSE · Docker
+
+**Components and documentation:**
+
+- **[Web frontend](https://github.com/fastuller88/grimorio-chat-frontend-release):** responsive conversation workspace, authenticated streaming, image attachments, voice transcription, and recovery after interruptions.
+- **[Backend](https://github.com/fastuller88/grimorio-chat-backend-release):** owner-scoped data access, durable responses, idempotent submissions, configurable context and memory, and verified private-core injection.
+
+The documentation covers ports and adapters, architecture diagrams, AI-assisted engineering practices, and request-preservation tests used to separate private behavior without changing prepared model requests.
 
 ### Carpool — Kombicar · 2023
 
