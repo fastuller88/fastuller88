@@ -2,11 +2,11 @@
 
 **Senior Software Engineer · Java · Node.js · AI-assisted development**
 
-I'm a software engineer with 13+ years of experience building software from initial concepts through architecture, implementation, deployment, and production operation. My experience combines financial backend systems, complete product development, and geospatial applications, with Java and Node.js as core backend technologies, including TypeScript services.
+I'm a software engineer with 13+ years of experience across financial systems, transport products, and geospatial applications. I take products from initial concepts through design, implementation, deployment, and production operation, with a strong backend foundation in Java, Node.js, and TypeScript.
 
 My recent work at **intive** focused on financial systems: reconciliation, settlement, and accounting workflows using Java, Spring Boot, Kafka, and SQL Server. I worked on parallel batch processing, retries and idempotency, query optimization, and backend integrations, alongside automated testing, CI/CD, monitoring, and incident analysis.
 
-Building products independently has taught me to translate operational needs into business rules, data models, APIs, and user experiences. I use AI-assisted workflows with explicit specifications, architecture boundaries, automated tests, and reviewable changes. The projects below show my product development experience and, in Grimorio, how I apply these practices to preserve behavior while evolving software.
+Building products independently has taught me to turn operational needs into business rules, data models, APIs, and user experiences. In my current AI-assisted work, I define requirements and design constraints, review changes, and use automated tests to verify behavior.
 
 [LinkedIn — experience and contact](https://www.linkedin.com/in/johnatan-astudillo-4b702533/)
 
@@ -59,4 +59,3 @@ An ecosystem I built to connect transport-company operations with online passeng
 - **Backend and messaging:** Java, Spring Boot, Kafka, Node.js, TypeScript, REST APIs.
 - **Data:** SQL Server, PostgreSQL, MongoDB.
 - **Testing and delivery:** JUnit, Mockito, Jenkins, GitHub Actions, Docker, OpenShift, AWS.
-- **AI-assisted engineering:** specifications, repository instructions, focused skills, and test-backed review.
